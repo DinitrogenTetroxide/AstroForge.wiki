@@ -1,1 +1,1 @@
-Coming soon!
+Coming soon! (You can try to learn from the example plugin in the mod's release for now)
