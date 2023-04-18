@@ -13,7 +13,7 @@ You technically can just start writing typical Lua code without anything additio
 In short, you can just ignore the LuaPlugin class altogether, but I recommend using it.
 
 ## Implementing the LuaPlugin class
-LuaPlugin is by default added into the variables of your plugin.
+LuaPlugin is by default added into the variables of your plugin, without any need for you to implement it yourself.
 
 I'll start off with setting up the mod menu element and initializing the LuaPlugin.
 
