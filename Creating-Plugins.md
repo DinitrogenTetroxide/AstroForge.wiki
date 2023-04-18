@@ -26,7 +26,7 @@ LuaPlugin.Description = "Put your description here"
 ```
 
 These five variables define the way your mod will appear in the mod menu. What do these do exactly?
-* `LuaPlugin.ID` - This defines the ID of your mod. If not set, will default to Name with spaces removed. Must not be the same as any other plugin or normal mod.
+* `LuaPlugin.ID` - This defines the ID of your mod. If not set, will default to Name with spaces removed (this will be implemented in the next update). Must not be the same as any other plugin or normal mod.
 * `LuaPlugin.Name` - The name your plugin will appear as in the mod menu. Can be anything. Note that when adding an element to the mod menu, the loader will put a `[LUA]` prefix before the name you set, so for example: The set name is `MyOwnPlugin`, while the name appearing in the mod menu will be `[LUA] MyOwnPlugin`
 * `LuaPlugin.Author` - The author of the mod. Set it to whatever nickname you use on the internet!
 * `LuaPlugin.Version` - The version of the mod.
