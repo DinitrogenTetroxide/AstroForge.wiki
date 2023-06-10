@@ -71,3 +71,11 @@ When calling instance methods, you have to use the `:` notation. In such case, t
 example = SomeClass()
 example:SomeMethod()
 ```
+## Useful variables
+`currentRocket` - Returns the currently/last controlled rocket. Using this out of World scene might result in a `nil` reference error and halt the execution of the entire plugin.
+
+`controllingARocket` - A boolean value that is set to true when the player is controlling a rocket.
+
+Both variables are checked and set by the loader on each frame.
+
+Due to a minor flaw in the variable assigning system, changes to the original variables will be accessible by the script in the next frame. This is to be fixed in one of the next updates.
